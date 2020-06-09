@@ -3,7 +3,7 @@
 The exit points website is hosted on github.com, and has been programmed so that we as curators can independently contribute pages for each of our concerts, *and* can write them in the very simple language of markdown.  
 
 **TL;DR**
-You will make a webpage for your show, written in a simple language called 'markdown'. When you finish the process outlined below, your page will load on the [main exit points website!](http://www.exitpoints.live) 
+You will make a webpage for your show, written in a simple language called 'markdown'. When you finish the process outlined below, your page will load on the [main exit points website!](http://exitpoints.github.io) 
 
 ## Setup:
 
@@ -17,7 +17,7 @@ You will make a webpage for your show, written in a simple language called 'mark
 
 ## Adding a new page for your concert
 
-1. Download the new webpage template by saving the text from [webpage template](https://raw.githubusercontent.com/michaelpalumbo/exitpoints/master/docs/template.html) 
+1. Download the new webpage template by saving the text from [webpage template](https://raw.githubusercontent.com/exitpoints/exitpoints.github.io/master/template.html) 
 
 2. Open the new webpage template in the Sublime Text editor. 
 
@@ -26,7 +26,7 @@ You will make a webpage for your show, written in a simple language called 'mark
 4. Rename the template file (save-as) to the name of your show. **do not use spaces** 
     i.e. exitpoints5.html
 
-5. If you included any images in your markdown, go to the [docs/images](https://github.com/michaelpalumbo/exitpoints/tree/master/docs/images) directory,
+5. If you included any images in your markdown, go to the [/images](https://github.com/exitpoints/exitpoints.github.io/tree/master/docs/images) directory,
   and upload your image using the 'upload files' button. (once uploaded, the green 'commit' button is the save button)
 
     1. Once uploaded, you'll need to update the image's url in your markdown code.
@@ -34,11 +34,11 @@ You will make a webpage for your show, written in a simple language called 'mark
     3. then right-click the actual image, select 'copy image address'
     4. then use this image address in the image link of your markdown code. 
 
-6. Once completed, go to the [docs/ directory](https://github.com/michaelpalumbo/exitpoints/tree/master/docs)
+6. Once completed, go to the [main directory](https://github.com/exitpoints/exitpoints.github.io/tree/master)
     and click the 'upload files' button, and add your new .html file. (click the green 'commit' button to finish. 
 
-7. Note that if you want to edit your page after it has been uploaded, return to the [website's directory](https://github.com/michaelpalumbo/exitpoints/tree/master/docs), click on your page, then click the little pencil  icon ![](https://raw.githubusercontent.com/michaelpalumbo/exitpoints/master/docs/images/edit_webpages.png)
+7. Note that if you want to edit your page after it has been uploaded, return to the [website's directory](https://github.com/exitpoints/exitpoints.github.io/tree/master), click on your page, then click the little pencil  icon ![](https://raw.githubusercontent.com/exitpoints/exitpoints.github.io/master/images/edit_webpages.png)
 
 8. Send a message to Michael on discord letting him know that your page is uploaded, and just tell him the name of the .html file so he can link to it on the main site. 
 
-9. When you have a poster ready for the show, remember to upload it to [docs/images](https://github.com/michaelpalumbo/exitpoints/tree/master/docs/images) and tell Michael the name of the file so he can add it to the main site.  
+9. When you have a poster ready for the show, remember to upload it to [docs/images](https://github.com/exitpoints/exitpoints.github.io/tree/master/images) and tell Michael the name of the file so he can add it to the main site.  
