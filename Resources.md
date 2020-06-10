@@ -1,4 +1,4 @@
-The following list  was sourced from [Stefano Fasciani's website](https://stefanofasciani.com/?p=1550)
+The following list was lifted directly from [Stefano Fasciani's website](https://stefanofasciani.com/?p=1550)
 
 Software for online jamming:
 <p><a href="https://ccrma.stanford.edu/software/jacktrip/">Jacktrip</a><br />
